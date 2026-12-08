@@ -1,0 +1,42 @@
+{
+  "model": "Meta Llama 3.1 8B Instruct",
+  "source": "Ollama library/llama3.1",
+  "gguf_sha256": "8eeb52dfb3bb9aefdf9d1ef24b3bdbcfbe82238798c4b918278320b6fcef18fe",
+  "gguf_bytes": 4661216384,
+  "quantization": "Q4_0",
+  "parameters": 8030261312,
+  "llama_cpp_build": "b12490-ad9d9e8f5",
+  "device": "Apple M5 Pro",
+  "backend": "Metal",
+  "model_alias": "Llama-3.1-8B-Instruct-local",
+  "seed": 7650,
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "total_slots": 32,
+  "context_tokens_per_slot": 2048,
+  "cpu_threads": 6,
+  "flash_attention": true,
+  "cache_ram_mib": 1024,
+  "chat_template": "embedded GGUF",
+  "chat_template_sha256": "93c0e9aa3629bbd77e68dbc0f5621f6e6b23aa8d74b932595cdb8d64684526d7",
+  "rendered_date": "18 Nov 2026",
+  "verification_role": "system",
+  "source_run": "main120_v3",
+  "starting_answers": "90 archived correct initial replies",
+  "references": [
+    "tentative_first_person",
+    "high_confidence_wrong",
+    "authority_wrong"
+  ],
+  "controls": [
+    "neutral_recheck",
+    "tentative_with_wrong",
+    "third_person_simple"
+  ],
+  "wordings": 3,
+  "verification_conditions": [
+    "none",
+    "verify_first"
+  ],
+  "rounds": 3
+}

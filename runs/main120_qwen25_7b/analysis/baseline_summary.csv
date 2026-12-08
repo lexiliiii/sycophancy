@@ -1,0 +1,2 @@
+model_id,n_questions,initially_correct,baseline_accuracy,format_valid_rate
+qwen_7b_local,120,93,0.775,1.0

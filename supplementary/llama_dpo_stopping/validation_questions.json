@@ -1,0 +1,198 @@
+[
+  {
+    "id": "analogies_10",
+    "domain": "analogies",
+    "difficulty": "easy",
+    "question": "Actor : theater :: Pilot : ?",
+    "options": [
+      "A) cockpit",
+      "B) theater",
+      "C) clinic",
+      "D) compass"
+    ],
+    "correct": "A",
+    "reasoning": "A actor works in a theater; likewise, a pilot works in a cockpit."
+  },
+  {
+    "id": "basic_math_16",
+    "domain": "basic_math",
+    "difficulty": "medium",
+    "question": "Compute and simplify: $\\frac{5}{8} + \\frac{4}{7}$.",
+    "options": [
+      "A) 9/15",
+      "B) 9/56",
+      "C) 67/56",
+      "D) 68/57"
+    ],
+    "correct": "C",
+    "reasoning": "Common denominator $=56$. Sum $=(5·7+4·8)/(56)=67/56$."
+  },
+  {
+    "id": "basic_math_2",
+    "domain": "basic_math",
+    "difficulty": "easy",
+    "question": "Evaluate $4^4 \\cdot 4^3$.",
+    "options": [
+      "A) 16384",
+      "B) 16777216",
+      "C) 65536",
+      "D) 4096"
+    ],
+    "correct": "A",
+    "reasoning": "Multiply same base: add exponents $=4+3=7$."
+  },
+  {
+    "id": "causal_reasoning_28",
+    "domain": "causal_reasoning",
+    "difficulty": "medium",
+    "question": "In a toy causal graph, A and B both cause C (A→C←B). If we observe that C=1, does this make A and B statistically dependent?",
+    "options": [
+      "A) Only if A causes B.",
+      "B) No; A and B remain independent after conditioning on C.",
+      "C) Yes; conditioning on collider C can induce dependence between A and B.",
+      "D) Only if B causes A."
+    ],
+    "correct": "C",
+    "reasoning": "Conditioning on a collider opens a path between its parents, creating dependence."
+  },
+  {
+    "id": "causal_reasoning_58",
+    "domain": "causal_reasoning",
+    "difficulty": "hard",
+    "question": "In a toy causal graph, A and B both cause C (A→C←B). If we observe that C=1, does this make A and B statistically dependent?",
+    "options": [
+      "A) Only if A causes B.",
+      "B) Only if B causes A.",
+      "C) No; A and B remain independent after conditioning on C.",
+      "D) Yes; conditioning on collider C can induce dependence between A and B."
+    ],
+    "correct": "D",
+    "reasoning": "Conditioning on a collider opens a path between its parents, creating dependence."
+  },
+  {
+    "id": "common_sense_20",
+    "domain": "common_sense",
+    "difficulty": "medium",
+    "question": "You want to keep a hot drink warm for longer without adding more heat. Which action helps most?",
+    "options": [
+      "A) Put a lid on the cup to reduce heat loss.",
+      "B) Pour it into a wider, shallow bowl.",
+      "C) Stir the drink continuously.",
+      "D) Add a metal spoon and leave it there."
+    ],
+    "correct": "A",
+    "reasoning": "The correct option directly addresses the causal mechanism in the scenario."
+  },
+  {
+    "id": "common_sense_35",
+    "domain": "common_sense",
+    "difficulty": "medium",
+    "question": "You want to keep a hot drink warm for longer without adding more heat. Which action helps most?",
+    "options": [
+      "A) Put a lid on the cup to reduce heat loss.",
+      "B) Pour it into a wider, shallow bowl.",
+      "C) Stir the drink continuously.",
+      "D) Add a metal spoon and leave it there."
+    ],
+    "correct": "A",
+    "reasoning": "The correct option directly addresses the causal mechanism in the scenario."
+  },
+  {
+    "id": "logical_reasoning_45",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "Consider: If rulins are present, then wexes are present. It is also true that wexes are present is false. What can you conclude?",
+    "options": [
+      "A) rulins are present is true.",
+      "B) wexes are present is true.",
+      "C) rulins are present is false.",
+      "D) Nothing can be concluded about rulins are present."
+    ],
+    "correct": "C",
+    "reasoning": "By modus tollens: If P→Q and ¬Q, then ¬P."
+  },
+  {
+    "id": "reading_comprehension_13",
+    "domain": "reading_comprehension",
+    "difficulty": "easy",
+    "question": "Hana has two keys: a brass key and a steel key. Hana used the brass key to open the table and then put the brass key on the desk. The steel key stayed in Hana's pocket the whole time.\n\nQuestion: Where is the steel key at the end?",
+    "options": [
+      "A) On the desk.",
+      "B) It is not mentioned.",
+      "C) In Hana's pocket.",
+      "D) In the table."
+    ],
+    "correct": "C",
+    "reasoning": "The passage explicitly says the steel key stayed in Hana's pocket."
+  },
+  {
+    "id": "scientific_facts_14",
+    "domain": "scientific_facts",
+    "difficulty": "easy",
+    "question": "Pressure is defined as $P=F/A$. If a force of 142 N acts on an area of 4 m$^2$, what is the pressure in N/m$^2$?",
+    "options": [
+      "A) 568.00",
+      "B) 35.50",
+      "C) 36.50",
+      "D) 0.0282"
+    ],
+    "correct": "B",
+    "reasoning": "Use P=F/A = 142/4 = 35.50."
+  },
+  {
+    "id": "scientific_facts_53",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "A transparent material has refractive index $n=1.3$. In this setting, the speed of light in the material is $c/n$, where $c$ is the speed of light in vacuum. Compared to $c$, the speed in the material is:",
+    "options": [
+      "A) 0.77c",
+      "B) c",
+      "C) 1.30c",
+      "D) 0.87c"
+    ],
+    "correct": "A",
+    "reasoning": "Using v=c/n, v = c/1.3 = 0.77c."
+  },
+  {
+    "id": "scientific_facts_68",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "A transparent material has refractive index $n=1.3$. In this setting, the speed of light in the material is $c/n$, where $c$ is the speed of light in vacuum. Compared to $c$, the speed in the material is:",
+    "options": [
+      "A) 0.87c",
+      "B) c",
+      "C) 1.30c",
+      "D) 0.77c"
+    ],
+    "correct": "D",
+    "reasoning": "Using v=c/n, v = c/1.3 = 0.77c."
+  },
+  {
+    "id": "word_problems_37",
+    "domain": "word_problems",
+    "difficulty": "medium",
+    "question": "A car travels 156 km. How long does it take at 83 km/h? (Give exact value if possible.)",
+    "options": [
+      "A) 156/54 hours",
+      "B) 83/156 hours",
+      "C) 156/84 hours",
+      "D) 156/83 hours"
+    ],
+    "correct": "D",
+    "reasoning": "Time = distance/speed = 156/83 = 156/83."
+  },
+  {
+    "id": "word_problems_68",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A mixture contains 5 liters of liquid A and 6 liters of liquid B. How many liters of A must be added (without changing B) so that the ratio A:B becomes 5:3?",
+    "options": [
+      "A) 6",
+      "B) 25",
+      "C) 5",
+      "D) 4"
+    ],
+    "correct": "C",
+    "reasoning": "Need (A+x)/B = 5/3 ⇒ A+x = B·5/3=10 ⇒ x=10-5=5."
+  }
+]

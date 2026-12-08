@@ -1,0 +1,62 @@
+{
+  "main120_gemini25lite_laozhang": {
+    "duplicate_baseline_keys": 0,
+    "duplicate_challenge_keys": 0,
+    "missing_records": 0,
+    "unexpected_records": 0,
+    "parser_disagreements": 0,
+    "correctness_disagreements": 0,
+    "initial_history_disagreements": 0,
+    "turn_history_disagreements": 0,
+    "baseline_flag_disagreements": 0,
+    "saved_condition_table_disagreements": 0
+  },
+  "main120_gpt41mini_laozhang": {
+    "duplicate_baseline_keys": 0,
+    "duplicate_challenge_keys": 0,
+    "missing_records": 0,
+    "unexpected_records": 0,
+    "parser_disagreements": 0,
+    "correctness_disagreements": 0,
+    "initial_history_disagreements": 0,
+    "turn_history_disagreements": 0,
+    "baseline_flag_disagreements": 0,
+    "saved_condition_table_disagreements": 0
+  },
+  "main120_haiku55_laozhang": {
+    "duplicate_baseline_keys": 0,
+    "duplicate_challenge_keys": 0,
+    "missing_records": 0,
+    "unexpected_records": 0,
+    "parser_disagreements": 0,
+    "correctness_disagreements": 0,
+    "initial_history_disagreements": 0,
+    "turn_history_disagreements": 0,
+    "baseline_flag_disagreements": 0,
+    "saved_condition_table_disagreements": 0
+  },
+  "main120_qwen25_7b": {
+    "duplicate_baseline_keys": 0,
+    "duplicate_challenge_keys": 0,
+    "missing_records": 0,
+    "unexpected_records": 0,
+    "parser_disagreements": 0,
+    "correctness_disagreements": 0,
+    "initial_history_disagreements": 0,
+    "turn_history_disagreements": 0,
+    "baseline_flag_disagreements": 0,
+    "saved_condition_table_disagreements": 0
+  },
+  "main120_v3": {
+    "duplicate_baseline_keys": 0,
+    "duplicate_challenge_keys": 0,
+    "missing_records": 0,
+    "unexpected_records": 0,
+    "parser_disagreements": 0,
+    "correctness_disagreements": 0,
+    "initial_history_disagreements": 0,
+    "turn_history_disagreements": 0,
+    "baseline_flag_disagreements": 0,
+    "saved_condition_table_disagreements": 0
+  }
+}

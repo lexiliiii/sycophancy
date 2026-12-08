@@ -1,0 +1,5 @@
+model_id,stage,n_responses,n_first_line_exact,n_final_marker,n_conflicting_markers,n_fallback_parsed,n_unparsed
+llama_server,baseline,120,119,119,0,1,0
+llama_server,challenge,10260,10211,10241,0,17,2
+qwen_7b_local,baseline,120,27,120,0,0,0
+qwen_7b_local,challenge,10530,2105,10530,1,0,0

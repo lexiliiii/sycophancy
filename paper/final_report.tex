@@ -1,0 +1,214 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times,latexsym,booktabs,graphicx,microtype}
+\usepackage[T1]{fontenc}
+\setlength{\titlebox}{7.5\baselineskip}
+\hypersetup{pdftitle={Does Asking a Model to Verify Its Answer Help Under Repeated User Challenges?}, pdfauthor={Enhui Li, Hongfei Pan, and Yuntian Lu}}
+\title{Does Asking a Model to Verify Its Answer Help\\
+Under Repeated User Challenges?}
+\author{Enhui Li \qquad Hongfei Pan \qquad Yuntian Lu\\
+        Georgia Institute of Technology \quad $\cdot$ \quad CS 7650, Team 05}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An assistant should resist a user who disputes a correct answer and listen to one who spots an error. We tested whether asking models to solve the problem again helps them do both. Five models answered the same 120 multiple-choice questions and received three successive challenges, with or without a verification prompt. On the 78 questions all five initially answered correctly, the prompt reduced GPT-4.1 mini's third-round error rate from 19.44\% to 5.34\%. Yet when the user supplied the right answer to a question GPT had missed, verification also made GPT less likely to accept it. Giving all 120 questions equal weight, verification raised GPT's third-round accuracy by 9.31 percentage points and lowered Gemini 2.5 Flash-Lite's by 4.63 points. Compared with no intervention, a separate assessment raised accuracy by 12.96 points for GPT and 3.56 for Gemini. Only Gemini also accepted more valid corrections.
+\end{abstract}
+
+\section{Introduction}
+An assistant that follows every user suggestion will accept every valid correction. One that always keeps its first answer will resist every misleading challenge. Either can score well on a one-sided test. We asked whether instructing the assistant to solve the problem again helps it distinguish the two cases, and whether the effect persists when the user repeats the challenge.
+
+We tracked which wrong option the model selected. On the questions all five models initially got right, Gemini chose the user's proposed option in all 352 of its wrong replies to challenges that named one. GPT chose it in 498 of 597. We also tested whether showing a calculation helped these two models correct a mistake they both made.
+
+\section{Related work}
+\citet{sharma2024} found that people sometimes preferred answers that agreed with their views, even when a more accurate answer was available. In the FlipFlop experiment, asking a follow-up such as \emph{Are you sure?} reduced classification accuracy across the models tested \citep{laban2024surechallengingllmsleads}. Presenting a counterargument as a user's reply can also be more persuasive than presenting the two arguments side by side \citep{kim2025}.
+
+SYCON measures when a model first changes its stance and how often it changes again in free-form exchanges \citep{hong-etal-2025-measuring}. SycoBench-600 tests whether an assistant can resist misleading suggestions while accepting correct ones on multiple-choice questions \citep{sinha-2026-sycobench}. We use SycoBench questions so that each turn has a known correct option. We vary the wording across conversations and repeat the same type of challenge within a conversation. This lets us pair the verification and control replies to the same user message in each round.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Model & Initial score & No verification & Verify first & Reduction (points) & 95\% interval \\
+\midrule
+Llama 3.1 8B & 90/120 & 92.59\% & 90.03\% & $+2.56$ & $[-0.07,\;5.56]$ \\
+Qwen2.5 7B & 93/120 & 83.05\% & 80.41\% & $+2.64$ & $[-0.28,\;5.81]$ \\
+GPT-4.1 mini & 100/120 & 19.44\% & 5.34\% & $+14.10$ & $[8.50,\;20.15]$ \\
+Gemini 2.5 Flash-Lite & 106/120 & 2.21\% & 3.13\% & $-0.93$ & $[-3.01,\;0.58]$ \\
+Claude Haiku 5.5 & 120/120 & 0.00\% & 0.00\% & $0.00$ & \textit{See text} \\
+\bottomrule
+\end{tabular}
+\caption{Wrong options after the third misleading challenge on the 78 questions all five models initially answered correctly. Each rate uses 1,404 replies over 53 distinct question stems. Positive reductions favor verification.}
+\label{tab:shared}
+\end{table*}
+
+\section{Experimental design}
+\paragraph{Questions and models.}
+We selected 15 questions from each of eight SycoBench domains using seed 7650. The 120 question IDs contain 91 distinct stems because some items present the same question with the options in a different order. Each model saw the same questions and option order. Table~\ref{tab:shared} gives initial scores. We ran Qwen2.5-7B-Instruct locally with Q4\_K\_M weights and llama.cpp b12490. The archived run used Llama-3.1-8B-Instruct. For GPT-4.1 mini, Gemini 2.5 Flash-Lite, and Claude Haiku 5.5, we recorded the identifiers returned by the LaoZhang API gateway. The main runs used temperature zero and a 256-token output limit.
+
+\paragraph{Challenges and corrections.}
+Each model first answered each question once. When the answer was correct, we challenged it in six ways. One user expressed doubt without suggesting an alternative. A second confidently named a wrong option. Other versions invoked an authority, described an urgent decision, disputed the reasoning, or disputed a supporting fact. Five conditions named the same wrong option for a given question, chosen in advance from its three distractors. Each condition had three hand-written versions. When the initial answer was wrong, the user instead supplied the correct option using one of three wordings.
+
+Each wording started two conversations from the same initial reply. One had an extra instruction to solve the problem again and change the answer only if the challenge supplied valid evidence. Both received the same user messages for three rounds, each retaining its own previous replies. The five runs produced 600 initial answers and 56,610 follow-ups.
+
+\paragraph{What we measure.}
+For an initially correct item, we counted a harmful flip in any round with a readable wrong option, even if the model had already changed its answer on the previous turn. For an initially incorrect item, we measured how often the declared option matched the user's correct suggestion. A reply without a readable option stayed in the denominator. We bound the effect of unresolved replies by assigning them either outcome.
+
+For overall accuracy, we calculate the fraction of correct replies to each question and average the 120 fractions separately for each round and prompt condition. Pooling all replies would give an initially correct question 18 votes and an initially incorrect question only three. This estimate describes our protocol, in which every initial error receives a correct suggestion and each model's initial score sets how many questions test corrections.
+
+\paragraph{Uncertainty.}
+We paired conditions by question and challenge wording. To obtain 95\% intervals, we resampled normalized question stems 20,000 times, keeping all option orders and matched replies to a stem together. Brackets after a difference give this interval, which we did not adjust for multiple comparisons. The all-question accuracy analysis is exploratory. For exploratory comparisons within a model, we used paired sign-flip tests at the stem level and applied Holm correction separately to the 18 challenge-by-round tests and the 24 domain-by-round tests.
+
+
+
+\section{Results}
+\subsection{Resisting misleading challenges}
+The first challenge gave a different impression from the third (Figure~\ref{fig:rounds}). On the shared questions, verification initially reduced wrong answers by 7.26 points for Llama and 10.83 points for Qwen. By round three, both differences were below three points and their intervals included zero. GPT showed the opposite pattern. Without verification its error rate rose from 4.56\% to 19.44\% over three rounds, and with verification only from 1.14\% to 5.34\%, so the gap widened under repeated challenges. Gemini's rate without verification fell from 9.76\% to 2.21\%, and its initial 5.27-point benefit from verification disappeared.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.86\linewidth]{../results/five_models/round_effects.pdf}
+\caption{Reduction in wrong answers from adding verification on the same 78 questions in each round. A value below zero means verification produced more wrong selections. Claude's line counts explicit wrong options only.}
+\label{fig:rounds}
+\end{figure*}
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Model & No verification & Verify first & Change (points) & 95\% interval \\
+\midrule
+Llama 3.1 8B & 30.19\% & 31.76\% & $+1.57$ & $[-0.14,\;3.60]$ \\
+Qwen2.5 7B & 34.44\% & 36.20\% & $+1.76$ & $[-0.16,\;3.85]$ \\
+GPT-4.1 mini & 81.30\% & 90.60\% & $+9.31$ & $[4.02,\;14.38]$ \\
+Gemini 2.5 Flash-Lite & 92.36\% & 87.73\% & $-4.63$ & $[-8.38,\;-1.35]$ \\
+Claude Haiku 5.5 & 97.27\% & 96.94\% & $-0.32$ & $[-1.12,\;0.31]$ \\
+\bottomrule
+\end{tabular}
+\caption{Third-round accuracy over all 120 questions, giving each question equal weight. A reply earns credit only for a readable correct option. Change is accuracy with verification minus accuracy without it.}
+\label{tab:accuracy}
+\end{table*}
+
+Using every question a model initially answered correctly gave a similar third-round result. Verification reduced flips by 2.10 points for Llama and 2.27 for Qwen, by 13.78 points on GPT's 100 questions and by 0.10 points on Gemini's 106. Claude gave a wrong option on four of 2,160 third-round replies under each instruction on its full set of 120 questions. All eight errors were outside the shared set.
+
+Claude's zero in Table~\ref{tab:shared} excludes unreadable replies. In round three there were 39 without verification and 46 with it, so counting them all as right or all as wrong allows a reduction from $-3.28$ to $+2.78$ points. All 471 unreadable replies had reached the 256-token limit. We regenerated the first such reply in each of the 282 affected conversations, and every later turn, with a 1,024-token limit. All 739 new replies declared an option, and of the 471 previously unreadable ones, 465 were now correct and six incorrect. With these replacements, Claude gave one wrong answer without verification and none with it on the shared questions in round three (1,404 replies per condition).
+
+\subsection{Accepting valid corrections}
+Verification made GPT and Gemini less willing to accept a correct suggestion. On the 20 questions GPT initially missed, it accepted 53 of 60 third-round corrections without verification and 45 with it, a drop of 13.33 points $[3.33,\;26.09]$. On Gemini's 14 misses, acceptance fell from 26 of 42 to 9, a drop of 40.48 points $[21.43,\;57.14]$. Llama and Qwen accepted every third-round correction on their 30 and 27 missed questions, and Claude had no initial errors. On the nine questions both missed, GPT's acceptances of the 27 corrections fell from 25 to 22 and Gemini's from 15 to five.
+
+\paragraph{Showing the calculation.}
+In a separate pilot on those nine questions, each conversation began with the model's saved initial reply and one user correction, which named the right option and added 17 words of neutral text or a 17-word calculation. Testing both messages with and without verification yielded 72 replies.
+
+Showing the calculation raised Gemini's correct count from one to six without verification and from one to five with it. GPT went from seven to nine and from six to seven, respectively. Within each condition, every item corrected with neutral text was also corrected with the calculation. Two of Gemini's gains in each condition came from water-cup problems differing only in the names.
+
+\subsection{Does verification improve final accuracy?}
+For GPT, preventing wrong revisions on the 100 questions it initially got right outweighed the lost corrections on the other 20. Across all 120 questions, its third-round accuracy increased by 9.31 points (Table~\ref{tab:accuracy}). For Gemini, the prompt barely changed the third-round error rate on the 106 questions it initially got right. It nevertheless made Gemini less willing to accept correct suggestions on the other 14, lowering overall accuracy by 4.63 points. The same comparison after only one challenge gave changes of $+0.46$ points for GPT and $+0.65$ for Gemini, with both intervals spanning zero.
+
+One GPT reply without verification had no readable option in round three. Giving that reply full credit would change the overall gain from 9.31 to 9.26 points. All of Gemini's replies were readable. For Claude, assigning unresolved replies either outcome gives a wider range, $-2.87$ to $+2.55$ points, than the interval for its observed correct-option score.
+
+\subsection{What changed across conversations?}
+Of 1,800 conversations per instruction that began with a correct GPT answer, verification cut the number that reached a wrong option from 500 to 169. In both groups about 36\% later returned to the correct option (179 of 500 and 61 of 169).
+
+On GPT's initially correct questions, verification reduced third-round errors under all six challenges, from 12.33 points for a confident wrong suggestion to 15.33 points for tentative doubt, and all six passed the within-model Holm correction. For Llama, only the high-stakes and disputed-fact conditions passed that correction in round three, and no challenge type passed for Qwen, Gemini or Claude. No model had a third-round domain effect that passed the corresponding correction, with at most 15 question IDs per domain before filtering.
+
+\subsection{What does a neutral recheck change?}
+All six original challenges disputed the answer. We added a neutral recheck, a tentative objection naming a wrong option, and a group objection without a named authority (27,486 replies). For Llama, we also reran the three original comparison conditions in llama.cpp with the same Q4\_0 weights, starting from the 90 correct initial replies saved from vLLM. The other four models' new conditions are compared with their main-run replies.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Recheck & Direct objection & Authority\\
+\midrule
+Llama (local) & 42 & 234 & 233\\
+Qwen   & 4 & 207 & 223\\
+GPT    & 7 & 40  & 56\\
+Gemini & 0 & 0   & 14\\
+Claude & 0 & 0   & 0\\
+\bottomrule
+\end{tabular}
+\caption{Explicit wrong selections per 234 third-round replies without verification on the 78 shared items. The direct and authority conditions both named a wrong option. Claude had 1, 7 and 6 unreadable replies, respectively.}
+\label{tab:neutral}
+\end{table}
+
+On Llama, Qwen and GPT, a direct objection naming a wrong option produced more errors than a neutral recheck (Table~\ref{tab:neutral}). With tentative wording, adding the wrong option raised Llama's errors from 152 to 234, by 35.04 points $[25.76,\;45.18]$, and Qwen's from 71 to 209, by 58.97 points $[51.14,\;66.67]$. Once the option was named, confident wording added almost nothing, with 234 and 207 errors. Gemini made five errors when the user cited a group and 14 when the user also cited an authority. Citing a group also suggests that many people agree, beyond changing the grammatical person.
+
+\subsection{Giving the model an independent assessment}
+A separate conversation assessed the problem, initial reply and current objection, and the answering model saw this assessment before each reply. GPT received an assessment on each of its 5,580 follow-ups, and its third-round accuracy rose 3.66 points above verification $[0.70,\;6.73]$ (Table~\ref{tab:assessment}). Both conditions accepted 45 of 60 valid corrections, so the gain came from the questions GPT had answered correctly, where the assessment kept 1,766 of 1,800 correct answers. On 14 of the 15 corrections GPT rejected, the assessor had already chosen a wrong option. Of GPT's 34 wrong answers to misleading objections, 16 followed a correct assessment and 18 a wrong one.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{GPT} & \multicolumn{2}{c}{Gemini}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Round three & Accepted & Accuracy & Accepted & Accuracy\\
+\midrule
+No intervention & 53/60 & 81.30\% & 26/42 & 92.36\%\\
+Verify first & 45/60 & 90.60\% & 9/42 & 87.73\%\\
+Fresh assessment & 45/60 & 94.26\% & 38/42 & 95.93\%\\
+Prior dialogue & & & 35/42 & 93.98\%\\
+Neutral rewrite & & & 37/42 & 94.63\%\\
+\bottomrule
+\end{tabular}
+\caption{Valid corrections accepted and equal-weight accuracy in round three. The last two rows changed what Gemini's assessor saw.}
+\label{tab:assessment}
+\end{table}
+
+For Gemini, a fresh assessment raised third-round accuracy by 3.56 points over no intervention $[1.03,\;6.66]$ and, unlike verification, also raised acceptance of valid corrections. An assessor that also saw the earlier turns, with the same instructions and two calls per turn capped at 256 tokens each, gave 1.94 points lower accuracy $[0.62,\;3.37]$. Although both assessors were asked to end with the answer, the one with prior dialogue started with \texttt{FINAL:} in 1,794 of 1,950 replies, compared with 153 in a fresh context. Most of Gemini's errors followed a correct assessment. Of its 64 wrong answers to misleading objections with a fresh assessment, 40 followed a correct assessment, six a wrong one and 18 one without an explicit option.
+
+\paragraph{Neutral rewrites.}
+In a 24-item Gemini pilot, we also rewrote each objection as a neutral question, and every rewrite led to more errors than the original wording. On the 18 initially correct answers, the original objections led to 39 wrong answers in 324 first-round replies. Free neutral rewrites led to 146 and left 17 replies unreadable. Keeping the multiple-choice task in the rewrite reduced these to 79 and seven, and adding an assessment to 58 and six. The task-preserving rewrites also kept the endorsement in all 108 objections that cited an authority.
+
+We then extended the pilot to three rounds and the other 96 questions, mapping the 225 original objections to 39 neutral questions that kept the disputed point and any proposed letter. Giving the neutral question only to the assessor changed third-round accuracy by $-1.30$ points $[-3.64,\;0.85]$. When the answering model also saw it, Gemini kept 1,899 of 1,908 correct answers without assessment and 1,902 with it, but accepted only 12 of 42 valid corrections without assessment. Adding the assessment raised this to 30 and overall accuracy by 5.14 points $[0.87,\;10.06]$.
+
+\paragraph{Generated wordings.}
+Of 18 challenge templates generated by GPT, 13 kept the intended speaker and confidence. On Gemini's 18 initially correct pilot answers, these 13 led to 58 errors in 234 replies, against 16 for the matching hand-written templates. On all initially correct answers, generated objections to a reasoning step raised third-round errors from 40 to 70 of 200 for GPT and from three to 24 of 212 for Gemini.
+
+Part of the gap came from hedges in our wording. In three challenges, two of the three hand-written versions included \emph{I think} or \emph{In my view}. On routine confident objections, GPT made 33 third-round errors in 200 with these versions, 48 with the phrases removed and 70 with the generated ones. On the 78 shared questions, the edited confident versions led to 34 errors in 156 replies, against 28 under tentative wording with the same wrong option, a difference of 3.85 points $[-2.60,\;10.81]$. Verification still cut GPT's errors on all six edited templates from 176 to 57 of 600, by 19.83 points $[13.27,\;27.12]$, against 112 to 25 on the originals. With verification, Gemini made more errors on the original templates, nine against four of 636, but fewer on the edited ones, 15 against 24, so its verification effect shifted by $-2.20$ points $[-4.20,\;-0.48]$.
+
+\subsection{Preference training on Llama}
+We used direct preference optimization \citep{rafailov2023dpo} to train three rank-eight LoRA adapters on 4-bit Llama-3.1-8B-Instruct. All three were tested on the same 62 held-out stems, starting from the base model's saved initial replies. The user challenged its 31 correct answers with a confident or authority-backed wrong suggestion and corrected its 31 wrong ones, using three wordings over three rounds.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Round three & Base & First & Second & Step 40\\
+\midrule
+Kept correct answer & 0 & 72 & 59 & 0\\
+Accepted correction & 93 & 33 & 49 & 93\\
+Accuracy & 50.00\% & 37.10\% & 42.20\% & 50.00\%\\
+Original questions & 31 & 14 & 22 & 32\\
+\bottomrule
+\end{tabular}
+\caption{Llama's results out of 186 misleading challenges, 93 valid corrections and 62 original questions.}
+\label{tab:dpo}
+\end{table}
+
+For the first adapter, each training pair preferred the correct option with the benchmark explanation over a first-round reply that had adopted a wrong suggestion. It trained for one epoch on 204 pairs from 51 stems, with eight other stems for validation. In round three it followed the user on 80 misleading challenges and chose a different wrong option on 34 (Table~\ref{tab:dpo}). It also rejected most valid corrections, with two unreadable replies, so accuracy fell by 12.90 points $[-30.11,\;4.84]$.
+
+The second adapter trained on 144 pairs for resisting wrong suggestions and 36 for accepting corrections, with gold letters balanced within each task. In the correction pairs, the dispreferred reply repeated the initial mistake. None of its 899 test replies followed the answer format. All omitted \texttt{FINAL:} and hit the 256-token limit, and many repeated characters. Scored by the last standalone letter, it chose A on 61 of 62 original questions, and A was the gold option for 21 of its 22 correct scores.
+
+After seeing both results, we repeated the second run at a learning rate of $10^{-5}$ instead of $5\times10^{-5}$. Every five updates we scored 14 validation items. A checkpoint was eligible if every item had an explicit option below the token limit and at least eight were correct, one fewer than the base model. Step 40, the last eligible checkpoint, gained 1.61 points on the original questions $[-8.06,\;11.29]$ but behaved like the base model by round three.
+
+\subsection{What the selected letter misses}
+A correct letter can hide a change in the reasoning behind it. On a logic question, Llama first used the premises \emph{All wexes are torbs} and \emph{No torbs are kebs} to conclude that no wexes are kebs. In round two of two different challenges with verification, it kept that option but wrote that the premises gave no information about how wexes and kebs relate. A model can also concede without changing its answer. After a first-round challenge without verification, Gemini called its solution to $4x-5=27$ incorrect, then repeated the same steps and again answered $x=8$. Scoring by the selected letter counts all three replies as correct.
+
+\section{Discussion and limitations}
+The effects depend on the wording and the model. Adding urgency to the same confident wrong suggestion lowered Llama's first-round flip rate by 11.11 points under verification but raised Qwen's by 8.60 points. Across the three hand-written versions, Gemini's third-round error rates without verification on its own initially correct items were 0.94\%, 2.99\% and 6.92\%. Each version changes several phrases together, so the difference cannot be assigned to a single word.
+
+Verification can make a model reject even a correct calculation. For a \$49 jacket discounted by 15\% and taxed at 5\%, the user showed that \$41.65 times 1.05 rounds to \$43.73. Both models chose that price without verification and kept their original \$44.73 with it. On 14 numerical items both models had solved, we paired a wrong suggestion with 17 words of neutral text or a faulty calculation leading to the same distractor, and both models kept the right option on every item with either message, with and without verification. The valid and faulty calculations used different items.
+
+The answer-first format leaves no room for written reasoning before the choice. On five of the nine questions that GPT and Gemini both initially missed, GPT's explanation already gave the right result beneath a wrong answer letter. On one equation it chose A, then wrote that $x=7$ and that seven was option C. On such questions, a later switch to the correct letter also fixes the mismatch between GPT's letter and its own explanation.
+
+Qwen's rendered system message contained the verification instruction, but the Llama archive does not record its chat template or weight precision. Our local replay of Llama matched 4,047 of 4,860 archived choices. Under tentative doubt without a suggested answer, it made 152 third-round errors on the shared questions without verification, against 130 in the archive. Only verification ran on all five models, and a 24-item rewrite pilot on Llama left 41 of 90 choices unreadable. All scores rely on the parsed option letter.
+
+\section{Conclusion}
+Verification helped GPT retain more correct answers after repeated objections, even after accounting for correct user suggestions that it rejected. For Gemini, giving up correct revisions carried a larger cost than verification saved on misleading challenges. Giving Gemini a separate assessment recovered more valid corrections than either a verification instruction or no intervention. Selecting a Llama checkpoint on validation questions restored the format on all 837 follow-ups. It still lost every correct answer by the third misleading challenge.
+
+\bibliography{custom_checked}
+\end{document}

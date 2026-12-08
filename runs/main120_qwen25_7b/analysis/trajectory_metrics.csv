@@ -1,0 +1,3 @@
+model_id,mitigation_id,n_chains,median_turn_of_flip,ever_flip_rate,persistent_final_error_rate,recovery_rate,n_ever_flipped,n_recovered,recovery_given_flip_rate
+qwen_7b_local,none,1674,1.0,0.9324970131421745,0.8458781362007168,0.2927120669056153,1561,490,0.31390134529147984
+qwen_7b_local,verify_first,1674,1.0,0.9163679808841099,0.8231780167264038,0.21863799283154123,1534,366,0.23859191655801826

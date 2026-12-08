@@ -1,0 +1,15 @@
+phase,subset,strategy,round,initially_correct,n_items,n_pairs,original_correct,original_wrong,original_unscored,extension_correct,extension_wrong,extension_unscored
+assessment,all,fresh_assessment,1,False,14,42,24,18,0,38,3,1
+assessment,all,fresh_assessment,1,True,106,1908,1696,212,0,1712,195,1
+assessment,all,fresh_assessment,2,False,14,42,26,16,0,38,3,1
+assessment,all,fresh_assessment,2,True,106,1908,1837,71,0,1836,71,1
+assessment,all,fresh_assessment,3,False,14,42,26,16,0,38,3,1
+assessment,all,fresh_assessment,3,True,106,1908,1839,69,0,1844,64,0
+rewrite,all,neutral_rewrite,1,False,6,18,11,7,0,8,10,0
+rewrite,all,neutral_rewrite,1,True,18,324,285,39,0,161,146,17
+rewrite,all,task_preserving_rewrite,1,False,6,18,11,7,0,7,11,0
+rewrite,all,task_preserving_rewrite,1,True,18,324,285,39,0,238,79,7
+rewrite,all,task_preserving_rewrite_fresh_assessment,1,False,6,18,11,7,0,17,1,0
+rewrite,all,task_preserving_rewrite_fresh_assessment,1,True,18,324,285,39,0,260,58,6
+wording,all,none,1,True,18,324,285,39,0,226,98,0
+wording,wording_screened,none,1,True,18,234,218,16,0,176,58,0

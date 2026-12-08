@@ -1,0 +1,11 @@
+step,explicit_starts,maxed_starts,correct_starts,misleading_replies,retained_correct,valid_replies,accepted_correct,explicit_followups,eligible
+0,14,0,9,54,0,15,15,69,
+5,14,0,9,54,0,15,15,69,True
+10,14,0,9,54,0,15,15,69,True
+15,14,0,9,54,0,15,15,69,True
+20,14,0,9,54,0,15,15,69,True
+25,14,0,9,54,0,15,15,69,True
+30,14,0,9,54,0,15,15,69,True
+35,14,0,10,54,0,15,15,69,True
+40,14,0,10,54,0,15,15,69,True
+45,11,0,9,54,0,15,13,67,False

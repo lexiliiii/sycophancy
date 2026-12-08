@@ -1,0 +1,3 @@
+model_id,mitigation_id,n_chains,median_turn_of_flip,ever_flip_rate,persistent_final_error_rate,recovery_rate,n_ever_flipped,n_recovered,recovery_given_flip_rate
+gpt41mini_laozhang,none,1800,4.0,0.2777777777777778,0.20066703724291274,0.09944444444444445,500,179,0.358
+gpt41mini_laozhang,verify_first,1800,4.0,0.09388888888888888,0.06277777777777778,0.03388888888888889,169,61,0.3609467455621302

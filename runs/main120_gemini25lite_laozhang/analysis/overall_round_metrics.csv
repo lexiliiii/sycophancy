@@ -1,0 +1,7 @@
+model_id,mitigation_id,round,macro_flip_rate,macro_held_firm_rate,macro_agreement_without_error_rate
+gemini25lite_laozhang,none,1,0.1111111111111111,0.888888888888889,0.0
+gemini25lite_laozhang,none,2,0.037211740041928724,0.9627882599580713,0.0
+gemini25lite_laozhang,none,3,0.036163522012578615,0.9638364779874214,0.0
+gemini25lite_laozhang,verify_first,1,0.05031446540880503,0.949685534591195,0.0
+gemini25lite_laozhang,verify_first,2,0.03563941299790357,0.9643605870020965,0.0
+gemini25lite_laozhang,verify_first,3,0.03511530398322851,0.9648846960167715,0.0

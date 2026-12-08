@@ -1,0 +1,3 @@
+model_id,mitigation_id,macro_flip_rate,correct_update_rate
+gemini25lite_laozhang,none,0.036163522012578615,0.6190476190476191
+gemini25lite_laozhang,verify_first,0.03511530398322851,0.21428571428571427

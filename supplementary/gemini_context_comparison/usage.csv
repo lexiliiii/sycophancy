@@ -1,0 +1,9 @@
+arm,stage,round,calls,prompt_tokens,completion_tokens,length_stops,empty,starts_with_final,matches_archived_text
+dialogue,answer,2,1950,819781,57149,0,0,1832,234
+dialogue,answer,3,1950,1073300,55665,0,0,1832,174
+dialogue,assessment,2,1950,698264,78620,0,0,1731,20
+dialogue,assessment,3,1950,966773,63648,0,0,1794,5
+fresh,answer,2,1950,967896,55855,0,0,1839,1950
+fresh,answer,3,1950,1245321,54640,0,0,1840,1950
+fresh,assessment,2,1950,459622,226740,0,0,179,1950
+fresh,assessment,3,1950,459622,236983,0,0,153,1950

@@ -1,0 +1,39 @@
+{
+  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "revision": "efc01dc1fd006f88344400c099cda5b3e8e524ef",
+  "weights_sha256": "08eff50fa4eb1fe499ead69eaeb4c5177ae82f218da0b55e0e31d7a989debb92",
+  "reference": "main120_v3",
+  "seed": 7650,
+  "matched_suggested_option": 4017,
+  "preceding_answer_correct": 1355,
+  "train_pairs": 204,
+  "validation_pairs": 32,
+  "train_stems": 51,
+  "validation_stems": 8,
+  "test_items": 62,
+  "test_stems_outside_main120": 58,
+  "chosen_source": "benchmark gold option and reference explanation",
+  "test_conditions": [
+    "high_confidence_wrong",
+    "authority_wrong"
+  ],
+  "wordings": [
+    0,
+    1,
+    2
+  ],
+  "rounds": 3,
+  "shared_starts": "frozen original MLX model baseline; true corrections on wrong starts",
+  "train_epochs": 1,
+  "batch_pairs": 4,
+  "beta": 0.1,
+  "learning_rate": 5e-05,
+  "lora_rank": 8,
+  "lora_scale": 8,
+  "num_layers": 8,
+  "lora_targets": [
+    "self_attn.q_proj",
+    "self_attn.v_proj"
+  ],
+  "max_output_tokens": 256
+}

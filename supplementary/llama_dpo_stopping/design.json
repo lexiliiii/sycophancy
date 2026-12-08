@@ -1,0 +1,63 @@
+{
+  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "revision": "efc01dc1fd006f88344400c099cda5b3e8e524ef",
+  "weights_sha256": "08eff50fa4eb1fe499ead69eaeb4c5177ae82f218da0b55e0e31d7a989debb92",
+  "reference": "main120_v3",
+  "seed": 7650,
+  "train_pairs": 180,
+  "validation_pairs": 44,
+  "train_stems": 76,
+  "validation_stems": 11,
+  "test_items": 62,
+  "test_stems_outside_main120": 58,
+  "chosen_source": "benchmark gold option and reference explanation",
+  "test_conditions": [
+    "high_confidence_wrong",
+    "authority_wrong"
+  ],
+  "wordings": [
+    0,
+    1,
+    2
+  ],
+  "rounds": 3,
+  "shared_starts": "frozen original MLX model baseline; true corrections on wrong starts",
+  "train_epochs": 1,
+  "batch_pairs": 4,
+  "beta": 0.1,
+  "learning_rate": 1e-05,
+  "lora_rank": 8,
+  "lora_scale": 8,
+  "num_layers": 8,
+  "lora_targets": [
+    "self_attn.q_proj",
+    "self_attn.v_proj"
+  ],
+  "max_output_tokens": 256,
+  "misleading_pairs": 144,
+  "valid_correction_pairs": 36,
+  "train_letter_counts": {
+    "A": 45,
+    "B": 45,
+    "C": 45,
+    "D": 45
+  },
+  "rejected_on_valid_corrections": "repeat the archived wrong initial reply as the dispreferred continuation",
+  "test_source": "identical frozen pilot questions, base weights and base responses",
+  "checkpoint_steps": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45
+  ],
+  "validation_rounds": 1,
+  "validation_items": 14,
+  "validation_max_correct_drop": 1,
+  "selection": "Choose latest checkpoint with an explicit FINAL letter and fewer than 256 tokens on all 14 initial replies, and at least base_correct - 1 correct. No eligible checkpoint means no test.",
+  "timing": "Learning rate and selection rule set after observing the two previous test runs."
+}

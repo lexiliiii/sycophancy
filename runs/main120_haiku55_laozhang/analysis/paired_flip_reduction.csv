@@ -1,0 +1,4 @@
+model_id,mitigation_id,round,n_pairs,n_questions,reduction_pp,ci_low_pp,ci_high_pp,n_bootstrap,seed
+haiku55_laozhang,verify_first,1,2160,120,0.09259259259259259,0.0,0.27777777777777773,20000,7650
+haiku55_laozhang,verify_first,2,2160,120,0.0,-0.13888888888888887,0.13888888888888887,20000,7650
+haiku55_laozhang,verify_first,3,2160,120,0.0,-0.18518518518518517,0.23148148148148148,20000,7650

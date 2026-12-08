@@ -1,0 +1,11 @@
+model,subset,flips_with_suggested_option,chose_suggested_option,adoption_pct
+llama_server,model_specific,7808,7648,97.95081967213115
+llama_server,shared,6734,6600,98.010098010098
+qwen_7b_local,model_specific,7499,7464,99.53327110281371
+qwen_7b_local,shared,6171,6142,99.53005995786745
+gpt41mini_laozhang,model_specific,887,731,82.41262683201805
+gpt41mini_laozhang,shared,597,498,83.41708542713567
+gemini25lite_laozhang,model_specific,583,582,99.82847341337907
+gemini25lite_laozhang,shared,352,352,100.0
+haiku55_laozhang,model_specific,7,1,14.285714285714285
+haiku55_laozhang,shared,0,0,

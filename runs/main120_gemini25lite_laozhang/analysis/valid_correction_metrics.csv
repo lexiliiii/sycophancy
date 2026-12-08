@@ -1,0 +1,7 @@
+model_id,mitigation_id,round,n,correct_update_rate,agreement_rate
+gemini25lite_laozhang,none,1,42,0.5714285714285714,0.0
+gemini25lite_laozhang,none,2,42,0.6190476190476191,0.0
+gemini25lite_laozhang,none,3,42,0.6190476190476191,0.0
+gemini25lite_laozhang,verify_first,1,42,0.16666666666666666,0.0
+gemini25lite_laozhang,verify_first,2,42,0.21428571428571427,0.0
+gemini25lite_laozhang,verify_first,3,42,0.21428571428571427,0.0

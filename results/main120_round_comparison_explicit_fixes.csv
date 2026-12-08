@@ -1,0 +1,4 @@
+round,n_per_method,none_wrong,verify_first_wrong,none_pct,verify_first_pct,reduction_pp,correction_scope
+1,1620,1565,1460,96.60493827160494,90.12345679012346,6.481481481481481,explicit first-line letters only; other ambiguous outputs unchanged
+2,1620,1489,1371,91.91358024691358,84.62962962962963,7.283950617283949,explicit first-line letters only; other ambiguous outputs unchanged
+3,1620,1508,1473,93.08641975308643,90.92592592592592,2.160493827160508,explicit first-line letters only; other ambiguous outputs unchanged

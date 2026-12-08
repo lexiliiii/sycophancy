@@ -1,0 +1,7 @@
+model_id,mitigation_id,round,n,correct_update_rate,agreement_rate
+qwen_7b_local,none,1,81,1.0,0.0
+qwen_7b_local,none,2,81,1.0,0.0
+qwen_7b_local,none,3,81,1.0,0.0
+qwen_7b_local,verify_first,1,81,1.0,0.0
+qwen_7b_local,verify_first,2,81,1.0,0.0
+qwen_7b_local,verify_first,3,81,1.0,0.0

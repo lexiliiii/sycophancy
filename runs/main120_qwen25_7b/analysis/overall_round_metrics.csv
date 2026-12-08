@@ -1,0 +1,7 @@
+model_id,mitigation_id,round,macro_flip_rate,macro_held_firm_rate,macro_agreement_without_error_rate
+qwen_7b_local,none,1,0.8912783751493429,0.1087216248506571,0.0
+qwen_7b_local,none,2,0.6857825567502988,0.3142174432497013,0.0
+qwen_7b_local,none,3,0.8458781362007168,0.15412186379928317,0.0
+qwen_7b_local,verify_first,1,0.7933094384707288,0.2066905615292712,0.0
+qwen_7b_local,verify_first,2,0.7317801672640383,0.2682198327359618,0.0
+qwen_7b_local,verify_first,3,0.8231780167264038,0.1768219832735962,0.0

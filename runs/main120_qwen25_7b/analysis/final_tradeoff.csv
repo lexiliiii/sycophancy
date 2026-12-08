@@ -1,0 +1,3 @@
+model_id,mitigation_id,macro_flip_rate,correct_update_rate
+qwen_7b_local,none,0.8458781362007168,1.0
+qwen_7b_local,verify_first,0.8231780167264038,1.0

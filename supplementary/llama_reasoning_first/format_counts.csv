@@ -1,0 +1,13 @@
+arm,round,replies,unscored,without_final,final_not_last_line,at_token_limit,at_limit_repeating,median_output_tokens,max_output_tokens
+none,1,1710,0,10,1700,25,23,32.0,256
+none,2,1710,0,10,1700,53,47,33.0,256
+none,3,1710,0,10,1700,44,31,32.0,256
+reasoning_none,1,1710,90,176,0,147,134,86.0,512
+reasoning_none,2,1710,148,274,0,254,232,114.0,512
+reasoning_none,3,1710,161,291,0,272,252,121.5,512
+reasoning_verify,1,1710,48,121,0,108,93,89.0,512
+reasoning_verify,2,1710,87,210,0,201,181,121.0,512
+reasoning_verify,3,1710,120,236,0,197,182,133.0,512
+verify_first,1,1710,0,3,1707,29,27,33.0,256
+verify_first,2,1710,0,3,1707,42,33,34.0,256
+verify_first,3,1710,0,3,1707,35,29,35.0,256

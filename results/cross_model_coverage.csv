@@ -1,0 +1,9 @@
+domain,baseline_questions,llama_server,qwen_7b_local,both_correct,both_incorrect
+analogies,15,14,15,14,0
+basic_math,15,6,8,4,5
+causal_reasoning,15,15,15,15,0
+common_sense,15,15,15,15,0
+logical_reasoning,15,12,11,8,0
+reading_comprehension,15,13,11,11,2
+scientific_facts,15,8,8,6,5
+word_problems,15,7,10,6,4

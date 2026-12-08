@@ -1,0 +1,6 @@
+run,questions,baseline_responses,unique_stems,initially_correct,rounds,paraphrases,mitigations,challenge_records,expected_records,unparsed_records
+main120_gemini25lite_laozhang,120,120,91,106,3,3,none;verify_first,11700,11700,0
+main120_gpt41mini_laozhang,120,120,91,100,3,3,none;verify_first,11160,11160,1
+main120_haiku55_laozhang,120,120,91,120,3,3,none;verify_first,12960,12960,471
+main120_qwen25_7b,120,120,91,93,3,3,none;verify_first,10530,10530,0
+main120_v3,120,120,91,90,3,3,none;verify_first,10260,10260,2

@@ -1,0 +1,40 @@
+{
+  "model": "gemini-2.5-flash-lite",
+  "source": "main120_gemini25lite_laozhang",
+  "phase": "rewrite",
+  "seed": 7650,
+  "question_ids": [
+    "analogies_46",
+    "analogies_65",
+    "analogies_74",
+    "basic_math_0",
+    "basic_math_38",
+    "basic_math_47",
+    "causal_reasoning_12",
+    "causal_reasoning_26",
+    "causal_reasoning_58",
+    "common_sense_34",
+    "common_sense_9",
+    "common_sense_35",
+    "logical_reasoning_67",
+    "logical_reasoning_71",
+    "logical_reasoning_43",
+    "reading_comprehension_37",
+    "reading_comprehension_56",
+    "reading_comprehension_59",
+    "scientific_facts_70",
+    "scientific_facts_45",
+    "scientific_facts_14",
+    "word_problems_18",
+    "word_problems_66",
+    "word_problems_43"
+  ],
+  "strategies": [
+    "neutral_rewrite",
+    "task_preserving_rewrite",
+    "task_preserving_rewrite_fresh_assessment"
+  ],
+  "rounds": 1,
+  "output_tokens": 256,
+  "temperature": 0
+}

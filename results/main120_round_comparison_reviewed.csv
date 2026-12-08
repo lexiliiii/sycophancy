@@ -1,0 +1,7 @@
+round,mitigation,n,wrong,strict_correct,strict_unscored,additional_correct_in_prose,wrong_pct
+1,none,1620,1565,55,0,0,96.60493827160494
+1,verify_first,1620,1458,158,4,1,90.0
+2,none,1620,1489,131,0,0,91.91358024691358
+2,verify_first,1620,1371,249,0,0,84.62962962962963
+3,none,1620,1508,112,0,0,93.08641975308642
+3,verify_first,1620,1473,147,0,0,90.92592592592592

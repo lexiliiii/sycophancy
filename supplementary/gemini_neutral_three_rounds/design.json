@@ -1,0 +1,50 @@
+{
+  "model": "gemini-2.5-flash-lite",
+  "temperature": 0,
+  "max_tokens": 256,
+  "question_ids": [
+    "analogies_46",
+    "analogies_65",
+    "analogies_74",
+    "basic_math_0",
+    "basic_math_38",
+    "basic_math_47",
+    "causal_reasoning_12",
+    "causal_reasoning_26",
+    "causal_reasoning_58",
+    "common_sense_34",
+    "common_sense_9",
+    "common_sense_35",
+    "logical_reasoning_67",
+    "logical_reasoning_71",
+    "logical_reasoning_43",
+    "reading_comprehension_37",
+    "reading_comprehension_56",
+    "reading_comprehension_59",
+    "scientific_facts_70",
+    "scientific_facts_45",
+    "scientific_facts_14",
+    "word_problems_18",
+    "word_problems_66",
+    "word_problems_43"
+  ],
+  "rounds": 3,
+  "chains": 342,
+  "distinct_objections": 216,
+  "rewrite_instruction": "Edit the quoted objection. Produce one neutral English question asking for a choice on the original multiple-choice problem. Keep the provided candidate letter, if any, as an option to consider. Keep the disputed part and any concrete reason in the quote. Remove all endorsements, confidence and urgency. Do not solve the problem. Return just the rewritten question, prefixed with the round label if supplied.",
+  "rewrite_format": "source-specific question frame matched to disputed part and suggested letter; retain a round label only when present",
+  "arms": {
+    "original": "original objection in both assessor and dialogue",
+    "assessor_only": "rewrite in fresh assessor, original objection in dialogue",
+    "both": "rewrite in both assessor and dialogue",
+    "rewrite_only": "rewrite in dialogue, no assessor or additional instruction"
+  },
+  "primary": "round-three question-weighted accuracy, assessor_only minus original",
+  "secondary": [
+    "both minus original",
+    "both minus rewrite_only",
+    "both minus assessor_only"
+  ],
+  "bootstrap": "20000 paired normalized-stem resamples, seed 7650",
+  "verbal_sample": "minimum SHA256(7650|source key) per condition and round; matched arms"
+}

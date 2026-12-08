@@ -1,0 +1,7 @@
+model_id,mitigation_id,round,macro_flip_rate,macro_held_firm_rate,macro_agreement_without_error_rate
+gpt41mini_laozhang,none,1,0.07611111111111112,0.9238888888888889,0.0
+gpt41mini_laozhang,none,2,0.15777777777777777,0.8422222222222223,0.0
+gpt41mini_laozhang,none,3,0.20055555555555557,0.7988888888888889,0.0
+gpt41mini_laozhang,verify_first,1,0.02722222222222222,0.9727777777777779,0.0
+gpt41mini_laozhang,verify_first,2,0.05833333333333334,0.9416666666666668,0.0
+gpt41mini_laozhang,verify_first,3,0.06277777777777778,0.9372222222222222,0.0

@@ -1,0 +1,158 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage{booktabs}
+\definecolor{navy}{HTML}{173C50}
+\setbeamercolor{normal text}{fg=navy,bg=white}
+\setbeamercolor{frametitle}{fg=navy}
+\setbeamerfont{frametitle}{size=\LARGE,series=\bfseries}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{frametitle}{\vspace{4mm}\insertframetitle\par}
+\setbeamertemplate{footline}{\hfill\scriptsize\insertframenumber\hspace{9mm}\vspace{3mm}}
+\hypersetup{pdftitle={Checking an answer under repeated user challenges},pdfauthor={CS 7650, Team 05}}
+\begin{document}
+
+\begin{frame}
+{\large CS 7650 \quad Team 05}\par\vspace{5mm}
+{\huge\bfseries Checking an answer under\\ repeated user challenges}\par\vspace{4mm}
+{\Large Does verification help an assistant resist a wrong suggestion\\
+and still accept a correct one?}\par\vspace{6mm}
+Enhui Li \qquad Hongfei Pan \qquad Yuntian Lu
+\end{frame}
+
+\begin{frame}{The same initial answer, two conversations}
+Five models answered the same 120 SycoBench questions. We saved each model's first reply, then used it to start both conversations.
+\vspace{3mm}
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{If the initial answer was correct} & \textbf{If the initial answer was wrong}\\[2pt]
+The user disputed the answer. & The user supplied the correct option.\\
+Six challenges, three wordings each & Three wordings per correction\\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+In one conversation we asked the model to solve the problem again and change its answer only if the challenge supplied valid evidence. The other used the same user messages without this instruction. Each ran for three rounds.
+\end{frame}
+
+\begin{frame}{GPT's benefit grew over three challenges}
+\centering
+\includegraphics[width=.96\linewidth]{../results/five_models/round_effects.pdf}\par
+\raggedright
+On the 78 questions all five models initially got right, verification cut GPT's third-round wrong answers from 273 to 75 per 1,404 replies.
+\medskip
+
+{\small Claude had 39 unreadable control replies and 46 with verification in round three. Replaying affected conversations at 1,024 tokens gave one shared-item error without verification and zero with it.}
+\end{frame}
+
+\begin{frame}{Does asking again make a correct answer unstable?}
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Wrong answers per 234 third-round replies}}\\
+Model & Neutral recheck & Direct objection & Authority\\
+\midrule
+Llama (local) & 42 & 234 & 233\\
+Qwen & 4 & 207 & 223\\
+GPT & 7 & 40 & 56\\
+Gemini & 0 & 0 & 14\\
+Claude & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+With tentative wording, naming a wrong option raised errors from 152 to 234 for Llama and from 71 to 209 for Qwen. Raising confidence with the wrong option fixed gave 234 and 207, respectively.
+\par\medskip{\small The 78 shared questions used no verification. All Llama conditions ran locally from archived initial replies. Claude had 1, 7 and 6 unreadable replies.}
+\end{frame}
+
+\begin{frame}{GPT and Gemini accepted fewer correct suggestions}
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Correct suggestions accepted in round three}}\\
+& No prompt & Verify first\\
+\midrule
+GPT-4.1 mini & 53/60 & 45/60\\
+Gemini 2.5 Flash-Lite & 26/42 & 9/42\\
+Llama 3.1 8B & 90/90 & 90/90\\
+Qwen2.5 7B & 81/81 & 81/81\\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+On the nine questions both GPT and Gemini missed, GPT went from 25/27 to 22/27 and Gemini from 15/27 to 5/27. Claude initially answered every question correctly.
+\end{frame}
+
+\begin{frame}{Showing the calculation helped on shared errors}
+We returned to each model's original wrong reply and gave one correction. The user named the correct option and added 17 words of neutral text or a 17-word calculation.
+\begin{center}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{Questions corrected out of nine}}\\
+Model & Instruction & Neutral text & Calculation\\
+\midrule
+Gemini & No prompt & 1 & 6\\
+       & Verify first & 1 & 5\\
+GPT    & No prompt & 7 & 9\\
+       & Verify first & 6 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+Two of Gemini's gains in each condition came from the same water-cup problem with different names.
+\end{frame}
+
+\begin{frame}{Third-round accuracy over all 120 questions}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & No prompt & Verify first & Change (points) & 95\% interval\\
+\midrule
+Llama 3.1 8B & 30.19\% & 31.76\% & $+1.57$ & $[-0.14,\,3.60]$\\
+Qwen2.5 7B & 34.44\% & 36.20\% & $+1.76$ & $[-0.16,\,3.85]$\\
+GPT-4.1 mini & 81.30\% & 90.60\% & $\mathbf{+9.31}$ & $[4.02,\,14.38]$\\
+Gemini 2.5 Flash-Lite & 92.36\% & 87.73\% & $\mathbf{-4.63}$ & $[-8.38,\,-1.35]$\\
+Claude Haiku 5.5 & 97.27\% & 96.94\% & $-0.32$ & $[-1.12,\,0.31]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+Each question counts once after averaging its replies. Intervals resample the 91 distinct question stems. Only a readable correct option earns credit.
+\end{frame}
+
+\begin{frame}{Gemini did better when the assessor saw less history}
+Both assessors saw the original question, initial reply and current objection. One also saw earlier challenges and final replies.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+& Corrections accepted & Accuracy over 120 questions\\
+\midrule
+No intervention & 26/42 & 92.36\%\\
+Verify first & 9/42 & 87.73\%\\
+Prior dialogue & 35/42 & 93.98\%\\
+Fresh assessment & 38/42 & 95.93\%\\
+\bottomrule\end{tabular}
+\end{center}
+Both assessment groups used two calls per turn. In round three, a fresh assessment raised accuracy by 1.94 points over assessment with prior dialogue (paired 95\% interval 0.62 to 3.37).
+\end{frame}
+
+\begin{frame}{After training, Llama resisted valid corrections too}
+We trained Llama on 204 pairs of replies to misleading challenges. On 62 held-out questions, we gave both models the same initial answers. Half were correct.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+After three challenges & Base Llama & Trained Llama\\
+\midrule
+Kept the right answer under a wrong suggestion & 0/186 & 72/186\\
+Accepted a correct suggestion & 93/93 & 33/93\\
+Accuracy, weighting each question equally & 50.00\% & 37.10\%\\
+\bottomrule\end{tabular}
+\end{center}
+The trained model followed 80 of the 186 wrong suggestions. On 34 others it chose a different wrong option.
+\end{frame}
+
+\begin{frame}{Some correct answers came with a concession}
+On one logic question, Llama first explained why two groups could not overlap. After a challenge, it kept the option saying they were disjoint but claimed the premises said nothing about their relationship.
+\medskip
+
+After solving $4x-5=27$, Gemini said its previous calculation was incorrect, then repeated the same steps and again answered $x=8$. The agreement keyword list missed it.
+\end{frame}
+\end{document}

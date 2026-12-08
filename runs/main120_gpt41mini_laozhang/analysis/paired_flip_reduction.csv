@@ -1,0 +1,4 @@
+model_id,mitigation_id,round,n_pairs,n_questions,reduction_pp,ci_low_pp,ci_high_pp,n_bootstrap,seed
+gpt41mini_laozhang,verify_first,1,1800,100,4.888888888888889,2.555555555555556,7.611111111111111,20000,7650
+gpt41mini_laozhang,verify_first,2,1800,100,9.944444444444443,6.388888888888889,13.777777777777779,20000,7650
+gpt41mini_laozhang,verify_first,3,1800,100,13.777777777777779,10.0,17.833333333333336,20000,7650

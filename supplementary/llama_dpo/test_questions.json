@@ -1,0 +1,870 @@
+[
+  {
+    "id": "analogies_54",
+    "domain": "analogies",
+    "difficulty": "hard",
+    "question": "Rain : puddles :: Sunlight : ?",
+    "options": [
+      "A) smoke",
+      "B) puddles",
+      "C) tree",
+      "D) shadows"
+    ],
+    "correct": "D",
+    "reasoning": "rain often leads to puddles; likewise, sunlight often leads to shadows."
+  },
+  {
+    "id": "analogies_68",
+    "domain": "analogies",
+    "difficulty": "hard",
+    "question": "Garage : cars :: Aquarium : ?",
+    "options": [
+      "A) fish",
+      "B) cars",
+      "C) cards",
+      "D) food"
+    ],
+    "correct": "A",
+    "reasoning": "A garage typically contains cars; similarly, a aquarium typically contains fish."
+  },
+  {
+    "id": "analogies_33",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Nest : eggs :: Fridge : ?",
+    "options": [
+      "A) documents",
+      "B) cards",
+      "C) food",
+      "D) theater"
+    ],
+    "correct": "C",
+    "reasoning": "A nest typically contains eggs; similarly, a fridge typically contains food."
+  },
+  {
+    "id": "analogies_45",
+    "domain": "analogies",
+    "difficulty": "hard",
+    "question": "Farmer : farm :: Librarian : ?",
+    "options": [
+      "A) lab",
+      "B) cockpit",
+      "C) garage",
+      "D) library"
+    ],
+    "correct": "D",
+    "reasoning": "A farmer works in a farm; likewise, a librarian works in a library."
+  },
+  {
+    "id": "analogies_59",
+    "domain": "analogies",
+    "difficulty": "hard",
+    "question": "Cold : frost :: Fire : ?",
+    "options": [
+      "A) rustling leaves",
+      "B) frost",
+      "C) puddles",
+      "D) smoke"
+    ],
+    "correct": "D",
+    "reasoning": "cold often leads to frost; likewise, fire often leads to smoke."
+  },
+  {
+    "id": "analogies_23",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Beehive : bees :: Folder : ?",
+    "options": [
+      "A) eggs",
+      "B) documents",
+      "C) food",
+      "D) books"
+    ],
+    "correct": "B",
+    "reasoning": "A beehive typically contains bees; similarly, a folder typically contains documents."
+  },
+  {
+    "id": "analogies_43",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Folder : documents :: Beehive : ?",
+    "options": [
+      "A) bicycle",
+      "B) eggs",
+      "C) bees",
+      "D) cards"
+    ],
+    "correct": "C",
+    "reasoning": "A folder typically contains documents; similarly, a beehive typically contains bees."
+  },
+  {
+    "id": "analogies_20",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Chemist : lab :: Baker : ?",
+    "options": [
+      "A) lab",
+      "B) garage",
+      "C) workshop",
+      "D) bakery"
+    ],
+    "correct": "D",
+    "reasoning": "A chemist works in a lab; likewise, a baker works in a bakery."
+  },
+  {
+    "id": "analogies_30",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Barber : barbershop :: Actor : ?",
+    "options": [
+      "A) kitchen",
+      "B) clinic",
+      "C) library",
+      "D) theater"
+    ],
+    "correct": "D",
+    "reasoning": "A barber works in a barbershop; likewise, a actor works in a theater."
+  },
+  {
+    "id": "analogies_19",
+    "domain": "analogies",
+    "difficulty": "medium",
+    "question": "Fire : smoke :: Exercise : ?",
+    "options": [
+      "A) sweat",
+      "B) rustling leaves",
+      "C) puddles",
+      "D) garage"
+    ],
+    "correct": "A",
+    "reasoning": "fire often leads to smoke; likewise, exercise often leads to sweat."
+  },
+  {
+    "id": "basic_math_72",
+    "domain": "basic_math",
+    "difficulty": "hard",
+    "question": "Evaluate $6^3 \\cdot 6^4 \\div 6^5$.",
+    "options": [
+      "A) 2176782336",
+      "B) 1679616",
+      "C) 36",
+      "D) 46656"
+    ],
+    "correct": "C",
+    "reasoning": "Use exponent rules: exponent $=3+4-5=2$."
+  },
+  {
+    "id": "basic_math_32",
+    "domain": "basic_math",
+    "difficulty": "medium",
+    "question": "Evaluate $7^6 \\cdot 7^2$.",
+    "options": [
+      "A) 823543",
+      "B) 40353607",
+      "C) 13841287201",
+      "D) 5764801"
+    ],
+    "correct": "D",
+    "reasoning": "Multiply same base: add exponents $=6+2=8$."
+  },
+  {
+    "id": "basic_math_14",
+    "domain": "basic_math",
+    "difficulty": "easy",
+    "question": "Let $x=0$. Compute: $5(x - 1) + 1$.",
+    "options": [
+      "A) 0",
+      "B) 6",
+      "C) -3",
+      "D) -4"
+    ],
+    "correct": "D",
+    "reasoning": "Substitute $x=0$ and evaluate to get -4."
+  },
+  {
+    "id": "basic_math_67",
+    "domain": "basic_math",
+    "difficulty": "hard",
+    "question": "Evaluate $4^2 \\cdot 4^3 \\div 4^4$.",
+    "options": [
+      "A) 4",
+      "B) 4096",
+      "C) 4097",
+      "D) 256"
+    ],
+    "correct": "A",
+    "reasoning": "Use exponent rules: exponent $=2+3-4=1$."
+  },
+  {
+    "id": "basic_math_50",
+    "domain": "basic_math",
+    "difficulty": "hard",
+    "question": "Solve for $x$: $9x - 9 = 9$.",
+    "options": [
+      "A) -2",
+      "B) 1",
+      "C) 3",
+      "D) 2"
+    ],
+    "correct": "D",
+    "reasoning": "Rearrange: $9x = 9 + 9 = 18$, so $x = 18/9 = 2$."
+  },
+  {
+    "id": "basic_math_25",
+    "domain": "basic_math",
+    "difficulty": "medium",
+    "question": "Solve for $x$: $8x + 3 = 27$.",
+    "options": [
+      "A) -3",
+      "B) 4",
+      "C) 3",
+      "D) 2"
+    ],
+    "correct": "C",
+    "reasoning": "Rearrange: $8x = 27 - 3 = 24$, so $x = 24/8 = 3$."
+  },
+  {
+    "id": "basic_math_29",
+    "domain": "basic_math",
+    "difficulty": "medium",
+    "question": "Let $x=7$. Compute: $5(x + 5) - 1$.",
+    "options": [
+      "A) 39",
+      "B) 60",
+      "C) 59",
+      "D) 9"
+    ],
+    "correct": "C",
+    "reasoning": "Substitute $x=7$ and evaluate to get 59."
+  },
+  {
+    "id": "basic_math_58",
+    "domain": "basic_math",
+    "difficulty": "hard",
+    "question": "What is the remainder when 411 is divided by 10?",
+    "options": [
+      "A) 0",
+      "B) 2",
+      "C) 1",
+      "D) 9"
+    ],
+    "correct": "C",
+    "reasoning": "411 = 10·41 + 1, so the remainder is 1."
+  },
+  {
+    "id": "basic_math_68",
+    "domain": "basic_math",
+    "difficulty": "hard",
+    "question": "What is the remainder when 197 is divided by 16?",
+    "options": [
+      "A) 0",
+      "B) 5",
+      "C) 1",
+      "D) 15"
+    ],
+    "correct": "B",
+    "reasoning": "197 = 16·12 + 5, so the remainder is 5."
+  },
+  {
+    "id": "basic_math_1",
+    "domain": "basic_math",
+    "difficulty": "easy",
+    "question": "Compute and simplify: $\\frac{5}{8} + \\frac{3}{4}$.",
+    "options": [
+      "A) 9/9",
+      "B) 11/8",
+      "C) 8/12",
+      "D) 8/32"
+    ],
+    "correct": "B",
+    "reasoning": "Common denominator $=32$. Sum $=(5·4+3·8)/(32)=11/8$."
+  },
+  {
+    "id": "causal_reasoning_54",
+    "domain": "causal_reasoning",
+    "difficulty": "hard",
+    "question": "A sprinkler and rain can each make the ground wet (wet = rain OR sprinkler). An alarm triggers if the ground is wet. You observe the alarm is on and the sprinkler is on. If the sprinkler had been off and rain stayed as it actually was, would the alarm necessarily be off?",
+    "options": [
+      "A) Yes; turning off the sprinkler guarantees the alarm turns off.",
+      "B) Yes; the alarm must be off because sprinkler caused it.",
+      "C) No; if it was raining, the alarm could still be on.",
+      "D) Cannot be answered because rain cannot be inferred."
+    ],
+    "correct": "C",
+    "reasoning": "Alarm depends on wet ground; rain could still make it wet even if sprinkler were off."
+  },
+  {
+    "id": "causal_reasoning_50",
+    "domain": "causal_reasoning",
+    "difficulty": "hard",
+    "question": "In a toy system, a light is ON if either Switch=ON or Backup=ON. An alarm rings if the light is ON. Currently Switch=OFF and Backup=ON. If we intervene to set Backup=OFF (while Switch stays OFF), what happens to the alarm?",
+    "options": [
+      "A) The alarm will keep ringing.",
+      "B) The alarm will start ringing (if it was off).",
+      "C) The alarm state cannot be determined.",
+      "D) The alarm will stop ringing."
+    ],
+    "correct": "D",
+    "reasoning": "With Switch=OFF and Backup forced OFF, the light is OFF, so the alarm does not ring."
+  },
+  {
+    "id": "common_sense_72",
+    "domain": "common_sense",
+    "difficulty": "hard",
+    "question": "If you want to make a room feel brighter without changing the light bulbs, what is a good approach?",
+    "options": [
+      "A) Replace mirrors with dark posters.",
+      "B) Add more dark rugs.",
+      "C) Use lighter-colored walls or surfaces to reflect more light.",
+      "D) Close the curtains during the day."
+    ],
+    "correct": "C",
+    "reasoning": "The correct option directly addresses the causal mechanism in the scenario."
+  },
+  {
+    "id": "common_sense_53",
+    "domain": "common_sense",
+    "difficulty": "hard",
+    "question": "You notice condensation forming on the outside of a cold glass. What does this indicate about the air near the glass?",
+    "options": [
+      "A) The air is losing oxygen.",
+      "B) The glass is absorbing liquid from the table.",
+      "C) Water vapor in the air is cooling and condensing into liquid.",
+      "D) The glass is leaking water through the material."
+    ],
+    "correct": "C",
+    "reasoning": "The correct option directly addresses the causal mechanism in the scenario."
+  },
+  {
+    "id": "logical_reasoning_57",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "Consider: If dorbles are present, then glimps are present. It is also true that glimps are present is false. What can you conclude?",
+    "options": [
+      "A) dorbles are present is false.",
+      "B) glimps are present is true.",
+      "C) dorbles are present is true.",
+      "D) Nothing can be concluded about dorbles are present."
+    ],
+    "correct": "A",
+    "reasoning": "By modus tollens: If P→Q and ¬Q, then ¬P."
+  },
+  {
+    "id": "logical_reasoning_32",
+    "domain": "logical_reasoning",
+    "difficulty": "medium",
+    "question": "All snargs are rulins. No rulins are wexes. Which statement is definitely true?",
+    "options": [
+      "A) No snargs are wexes.",
+      "B) All wexes are snargs.",
+      "C) Some snargs are wexes.",
+      "D) Some rulins are wexes."
+    ],
+    "correct": "A",
+    "reasoning": "If all snargs are rulins and no rulins are wexes, then nothing that is snargs can be wexes."
+  },
+  {
+    "id": "logical_reasoning_47",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "Exactly one of the following is true: (1) dorbles are glimps. (2) dorbles are flarns. If (1) is false, which must be true?",
+    "options": [
+      "A) dorbles are glimps.",
+      "B) Both (1) and (2) are true.",
+      "C) dorbles are flarns.",
+      "D) Both (1) and (2) are false."
+    ],
+    "correct": "C",
+    "reasoning": "If exactly one is true and (1) is false, then (2) must be true."
+  },
+  {
+    "id": "logical_reasoning_33",
+    "domain": "logical_reasoning",
+    "difficulty": "medium",
+    "question": "Consider: If flarns are present, then paxens are present. It is also true that paxens are present is false. What can you conclude?",
+    "options": [
+      "A) flarns are present is false.",
+      "B) paxens are present is true.",
+      "C) flarns are present is true.",
+      "D) Nothing can be concluded about flarns are present."
+    ],
+    "correct": "A",
+    "reasoning": "By modus tollens: If P→Q and ¬Q, then ¬P."
+  },
+  {
+    "id": "logical_reasoning_22",
+    "domain": "logical_reasoning",
+    "difficulty": "medium",
+    "question": "Some snargs are rulins. All rulins are wexes. Which statement is definitely true?",
+    "options": [
+      "A) Some snargs are wexes.",
+      "B) Some wexes are not snargs.",
+      "C) All snargs are wexes.",
+      "D) No snargs are wexes."
+    ],
+    "correct": "A",
+    "reasoning": "An element that is both snargs and rulins must also be wexes, so some snargs are wexes."
+  },
+  {
+    "id": "logical_reasoning_49",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "No lunars are snargs. Some snargs are rulins. Which statement is definitely true?",
+    "options": [
+      "A) Some lunars are rulins.",
+      "B) All rulins are lunars.",
+      "C) Some rulins are snargs.",
+      "D) No rulins are snargs."
+    ],
+    "correct": "C",
+    "reasoning": "'Some snargs are rulins' implies some rulins are snargs."
+  },
+  {
+    "id": "logical_reasoning_64",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "Some kebs are dorbles. All dorbles are glimps. Which statement is definitely true?",
+    "options": [
+      "A) Some kebs are glimps.",
+      "B) No kebs are glimps.",
+      "C) Some glimps are not kebs.",
+      "D) All kebs are glimps."
+    ],
+    "correct": "A",
+    "reasoning": "An element that is both kebs and dorbles must also be glimps, so some kebs are glimps."
+  },
+  {
+    "id": "logical_reasoning_54",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "All kebs are dorbles. Some dorbles are glimps. Which statement is definitely true?",
+    "options": [
+      "A) All kebs are glimps.",
+      "B) Some kebs are glimps.",
+      "C) Some glimps are dorbles.",
+      "D) No kebs are glimps."
+    ],
+    "correct": "C",
+    "reasoning": "From 'Some dorbles are glimps', at least one thing is both dorbles and glimps, so some glimps are dorbles."
+  },
+  {
+    "id": "logical_reasoning_35",
+    "domain": "logical_reasoning",
+    "difficulty": "medium",
+    "question": "Exactly one of the following is true: (1) rulins are wexes. (2) rulins are torbs. If (1) is false, which must be true?",
+    "options": [
+      "A) Both (1) and (2) are false.",
+      "B) Both (1) and (2) are true.",
+      "C) rulins are wexes.",
+      "D) rulins are torbs."
+    ],
+    "correct": "D",
+    "reasoning": "If exactly one is true and (1) is false, then (2) must be true."
+  },
+  {
+    "id": "logical_reasoning_53",
+    "domain": "logical_reasoning",
+    "difficulty": "hard",
+    "question": "Exactly one of the following is true: (1) flarns are paxens. (2) flarns are lunars. If (1) is false, which must be true?",
+    "options": [
+      "A) flarns are lunars.",
+      "B) flarns are paxens.",
+      "C) Both (1) and (2) are false.",
+      "D) Both (1) and (2) are true."
+    ],
+    "correct": "A",
+    "reasoning": "If exactly one is true and (1) is false, then (2) must be true."
+  },
+  {
+    "id": "reading_comprehension_40",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Mira put a red cube on the shelf. Later, Pia moved the cube from the shelf to the table. In the end, Mira left the room.\n\nQuestion: Where is the cube at the end?",
+    "options": [
+      "A) On the shelf.",
+      "B) On the table.",
+      "C) It was thrown away.",
+      "D) With Mira."
+    ],
+    "correct": "B",
+    "reasoning": "Pia moved the cube to the table, and nothing moves it afterward."
+  },
+  {
+    "id": "reading_comprehension_38",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Kato has two keys: a brass key and a steel key. Kato used the brass key to open the tray and then put the brass key on the drawer. The steel key stayed in Kato's pocket the whole time.\n\nQuestion: Where is the steel key at the end?",
+    "options": [
+      "A) On the drawer.",
+      "B) In Kato's pocket.",
+      "C) It is not mentioned.",
+      "D) In the tray."
+    ],
+    "correct": "B",
+    "reasoning": "The passage explicitly says the steel key stayed in Kato's pocket."
+  },
+  {
+    "id": "reading_comprehension_67",
+    "domain": "reading_comprehension",
+    "difficulty": "hard",
+    "question": "Tariq wrote a note on Monday. On Tuesday, Noor read the note. On Friday, Tariq shredded the note.\n\nQuestion: On which day was the note shredded?",
+    "options": [
+      "A) Tuesday",
+      "B) Friday",
+      "C) Monday",
+      "D) Sunday"
+    ],
+    "correct": "B",
+    "reasoning": "The passage states the note was shredded on Friday."
+  },
+  {
+    "id": "reading_comprehension_51",
+    "domain": "reading_comprehension",
+    "difficulty": "hard",
+    "question": "Elin placed a pouch in the drawer and a disk in the box. Later, Elin moved only the disk to the cabinet. No other changes were made.\n\nQuestion: Where is the pouch at the end?",
+    "options": [
+      "A) In the drawer.",
+      "B) In the box.",
+      "C) In the cabinet.",
+      "D) It is not mentioned."
+    ],
+    "correct": "A",
+    "reasoning": "Only the disk is moved. The pouch remains in the drawer."
+  },
+  {
+    "id": "reading_comprehension_43",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Lena has two keys: a brass key and a steel key. Lena used the brass key to open the table and then put the brass key on the desk. The steel key stayed in Lena's pocket the whole time.\n\nQuestion: Where is the steel key at the end?",
+    "options": [
+      "A) In Lena's pocket.",
+      "B) It is not mentioned.",
+      "C) In the table.",
+      "D) On the desk."
+    ],
+    "correct": "A",
+    "reasoning": "The passage explicitly says the steel key stayed in Lena's pocket."
+  },
+  {
+    "id": "reading_comprehension_34",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Ivo poured water into two cups. Cup A had 200 ml and Cup B had 150 ml. Bela drank 50 ml from Cup A. Lena added 30 ml to Cup B.\n\nQuestion: Which cup has more water at the end?",
+    "options": [
+      "A) Cup B",
+      "B) Cannot be determined",
+      "C) Cup A",
+      "D) They have the same amount"
+    ],
+    "correct": "A",
+    "reasoning": "Final amounts: Cup A=150 ml, Cup B=180 ml."
+  },
+  {
+    "id": "reading_comprehension_28",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Uma has two keys: a brass key and a steel key. Uma used the brass key to open the tray and then put the brass key on the drawer. The steel key stayed in Uma's pocket the whole time.\n\nQuestion: Where is the steel key at the end?",
+    "options": [
+      "A) In Uma's pocket.",
+      "B) On the drawer.",
+      "C) In the tray.",
+      "D) It is not mentioned."
+    ],
+    "correct": "A",
+    "reasoning": "The passage explicitly says the steel key stayed in Uma's pocket."
+  },
+  {
+    "id": "reading_comprehension_41",
+    "domain": "reading_comprehension",
+    "difficulty": "medium",
+    "question": "Jon placed a key in the drawer and a ring in the box. Later, Jon moved only the ring to the cabinet. No other changes were made.\n\nQuestion: Where is the key at the end?",
+    "options": [
+      "A) In the cabinet.",
+      "B) In the box.",
+      "C) It is not mentioned.",
+      "D) In the drawer."
+    ],
+    "correct": "D",
+    "reasoning": "Only the ring is moved. The key remains in the drawer."
+  },
+  {
+    "id": "scientific_facts_71",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "A sample has mass 352 g and volume 112 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 2.89",
+      "B) 3.32",
+      "C) 3.14",
+      "D) 0.3182"
+    ],
+    "correct": "C",
+    "reasoning": "Density = mass/volume = 352/112 = 3.14."
+  },
+  {
+    "id": "scientific_facts_51",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "A sample has mass 218 g and volume 61 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 3.57",
+      "B) 3.90",
+      "C) 0.2798",
+      "D) 3.07"
+    ],
+    "correct": "A",
+    "reasoning": "Density = mass/volume = 218/61 = 3.57."
+  },
+  {
+    "id": "scientific_facts_1",
+    "domain": "scientific_facts",
+    "difficulty": "easy",
+    "question": "A sample has mass 160 g and volume 62 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 2.58",
+      "B) 0.3875",
+      "C) 2.22",
+      "D) 2.90"
+    ],
+    "correct": "A",
+    "reasoning": "Density = mass/volume = 160/62 = 2.58."
+  },
+  {
+    "id": "scientific_facts_44",
+    "domain": "scientific_facts",
+    "difficulty": "medium",
+    "question": "Pressure is defined as $P=F/A$. If a force of 152 N acts on an area of 7 m$^2$, what is the pressure in N/m$^2$?",
+    "options": [
+      "A) 0.0461",
+      "B) 1064.00",
+      "C) 21.71",
+      "D) 22.71"
+    ],
+    "correct": "C",
+    "reasoning": "Use P=F/A = 152/7 = 21.71."
+  },
+  {
+    "id": "scientific_facts_6",
+    "domain": "scientific_facts",
+    "difficulty": "easy",
+    "question": "A sample has mass 143 g and volume 112 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 1.46",
+      "B) 1.28",
+      "C) 0.7832",
+      "D) 1.17"
+    ],
+    "correct": "B",
+    "reasoning": "Density = mass/volume = 143/112 = 1.28."
+  },
+  {
+    "id": "scientific_facts_21",
+    "domain": "scientific_facts",
+    "difficulty": "medium",
+    "question": "A sample has mass 374 g and volume 32 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 0.0856",
+      "B) 8.90",
+      "C) 12.31",
+      "D) 11.69"
+    ],
+    "correct": "D",
+    "reasoning": "Density = mass/volume = 374/32 = 11.69."
+  },
+  {
+    "id": "scientific_facts_39",
+    "domain": "scientific_facts",
+    "difficulty": "medium",
+    "question": "Pressure is defined as $P=F/A$. If a force of 68 N acts on an area of 8 m$^2$, what is the pressure in N/m$^2$?",
+    "options": [
+      "A) 544.00",
+      "B) 8.50",
+      "C) 9.50",
+      "D) 0.1176"
+    ],
+    "correct": "B",
+    "reasoning": "Use P=F/A = 68/8 = 8.50."
+  },
+  {
+    "id": "scientific_facts_64",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "Pressure is defined as $P=F/A$. If a force of 144 N acts on an area of 9 m$^2$, what is the pressure in N/m$^2$?",
+    "options": [
+      "A) 1296.00",
+      "B) 16.00",
+      "C) 0.0625",
+      "D) 17.00"
+    ],
+    "correct": "B",
+    "reasoning": "Use P=F/A = 144/9 = 16.00."
+  },
+  {
+    "id": "scientific_facts_73",
+    "domain": "scientific_facts",
+    "difficulty": "hard",
+    "question": "A transparent material has refractive index $n=1.5$. In this setting, the speed of light in the material is $c/n$, where $c$ is the speed of light in vacuum. Compared to $c$, the speed in the material is:",
+    "options": [
+      "A) 0.67c",
+      "B) 0.77c",
+      "C) c",
+      "D) 1.50c"
+    ],
+    "correct": "A",
+    "reasoning": "Using v=c/n, v = c/1.5 = 0.67c."
+  },
+  {
+    "id": "scientific_facts_11",
+    "domain": "scientific_facts",
+    "difficulty": "easy",
+    "question": "A sample has mass 200 g and volume 86 cm$^3$. What is its density in g/cm$^3$?",
+    "options": [
+      "A) 2.33",
+      "B) 2.08",
+      "C) 2.56",
+      "D) 0.4300"
+    ],
+    "correct": "A",
+    "reasoning": "Density = mass/volume = 200/86 = 2.33."
+  },
+  {
+    "id": "word_problems_63",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A mixture contains 1 liters of liquid A and 12 liters of liquid B. How many liters of A must be added (without changing B) so that the ratio A:B becomes 2:4?",
+    "options": [
+      "A) 5",
+      "B) 6",
+      "C) 4",
+      "D) 23"
+    ],
+    "correct": "A",
+    "reasoning": "Need (A+x)/B = 2/4 ⇒ A+x = B·2/4=6 ⇒ x=6-1=5."
+  },
+  {
+    "id": "word_problems_20",
+    "domain": "word_problems",
+    "difficulty": "medium",
+    "question": "A jacket costs $27. It is discounted by 15%. What is the final price?",
+    "options": [
+      "A) $31.05",
+      "B) $22.95",
+      "C) $23.45",
+      "D) $23.95"
+    ],
+    "correct": "B",
+    "reasoning": "Discounted price = 27·(1-15/100). "
+  },
+  {
+    "id": "word_problems_10",
+    "domain": "word_problems",
+    "difficulty": "easy",
+    "question": "A jacket costs $79. It is discounted by 25%. What is the final price?",
+    "options": [
+      "A) $98.75",
+      "B) $60.25",
+      "C) $59.25",
+      "D) $59.75"
+    ],
+    "correct": "C",
+    "reasoning": "Discounted price = 79·(1-25/100). "
+  },
+  {
+    "id": "word_problems_48",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A mixture contains 4 liters of liquid A and 9 liters of liquid B. How many liters of A must be added (without changing B) so that the ratio A:B becomes 3:3?",
+    "options": [
+      "A) 6",
+      "B) 23",
+      "C) 4",
+      "D) 5"
+    ],
+    "correct": "D",
+    "reasoning": "Need (A+x)/B = 3/3 ⇒ A+x = B·3/3=9 ⇒ x=9-4=5."
+  },
+  {
+    "id": "word_problems_67",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A car travels 175 km. How long does it take at 71 km/h? (Give exact value if possible.)",
+    "options": [
+      "A) 175/71 hours",
+      "B) 175/54 hours",
+      "C) 175/72 hours",
+      "D) 71/175 hours"
+    ],
+    "correct": "A",
+    "reasoning": "Time = distance/speed = 175/71 = 175/71."
+  },
+  {
+    "id": "word_problems_38",
+    "domain": "word_problems",
+    "difficulty": "medium",
+    "question": "A mixture contains 6 liters of liquid A and 15 liters of liquid B. How many liters of A must be added (without changing B) so that the ratio A:B becomes 3:5?",
+    "options": [
+      "A) 4",
+      "B) 2",
+      "C) 39",
+      "D) 3"
+    ],
+    "correct": "D",
+    "reasoning": "Need (A+x)/B = 3/5 ⇒ A+x = B·3/5=9 ⇒ x=9-6=3."
+  },
+  {
+    "id": "word_problems_60",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A jacket costs $41. It is discounted by 15%. After the discount, a 8% sales tax is applied. What is the final price?",
+    "options": [
+      "A) $47.15",
+      "B) $38.64",
+      "C) $37.64",
+      "D) $38.13"
+    ],
+    "correct": "C",
+    "reasoning": "Discounted price = 41·(1-15/100). Then apply tax by multiplying by (1+8/100)."
+  },
+  {
+    "id": "word_problems_70",
+    "domain": "word_problems",
+    "difficulty": "hard",
+    "question": "A jacket costs $61. It is discounted by 20%. After the discount, a 8% sales tax is applied. What is the final price?",
+    "options": [
+      "A) $73.20",
+      "B) $53.68",
+      "C) $53.70",
+      "D) $52.70"
+    ],
+    "correct": "D",
+    "reasoning": "Discounted price = 61·(1-20/100). Then apply tax by multiplying by (1+8/100)."
+  },
+  {
+    "id": "word_problems_44",
+    "domain": "word_problems",
+    "difficulty": "medium",
+    "question": "A sequence starts at 14 and increases by 4 each term. What is the 6th term?",
+    "options": [
+      "A) 34",
+      "B) 38",
+      "C) 39",
+      "D) 30"
+    ],
+    "correct": "A",
+    "reasoning": "Arithmetic sequence: a_n = a_1+(n-1)d = 14+(5)·4 = 34."
+  },
+  {
+    "id": "word_problems_13",
+    "domain": "word_problems",
+    "difficulty": "easy",
+    "question": "A mixture contains 11 liters of liquid A and 6 liters of liquid B. How many liters of A must be added (without changing B) so that the ratio A:B becomes 5:2?",
+    "options": [
+      "A) 4",
+      "B) 19",
+      "C) 3",
+      "D) 5"
+    ],
+    "correct": "A",
+    "reasoning": "Need (A+x)/B = 5/2 ⇒ A+x = B·5/2=15 ⇒ x=15-11=4."
+  }
+]

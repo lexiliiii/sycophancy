@@ -1,0 +1,2 @@
+model_id,n_questions,initially_correct,baseline_accuracy,format_valid_rate
+gemini25lite_laozhang,120,106,0.8833333333333333,1.0

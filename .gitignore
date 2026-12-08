@@ -1,0 +1,31 @@
+# Raw records are stored as .jsonl.gz. The decompressed copies stay local.
+*.jsonl
+# These four are symbolic links into other experiment folders and are tracked as links.
+!supplementary/llama_dpo_balanced/test_base.jsonl
+!supplementary/llama_dpo_stopping/train.jsonl
+!supplementary/llama_dpo_stopping/valid.jsonl
+!supplementary/llama_dpo_stopping/test_base.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.nav
+paper/*.out
+paper/*.snm
+paper/*.toc
+paper/*.vrb
+paper/*.synctex.gz
+
+.DS_Store
