@@ -1,6 +1,6 @@
-# Verification Under Repeated User Challenges
+# Investigating LLM Response Changes Under User Challenges to Correct Answers
 
-This repository holds the code and data of a CS 7650 project at Georgia Tech by Enhui Li, Hongfei Pan and Yuntian Lu. The data are the raw model replies and the result tables computed from them. The report is in [paper/final_report.pdf](paper/final_report.pdf) and the slides are in [paper/project_talk.pdf](paper/project_talk.pdf).
+This repository contains the code, experimental configurations, raw model responses, and computed results for a CS 7650 project at Georgia Tech by Enhui Li, Hongfei Pan, and Yuntian Lu.
 
 ## Research question
 
@@ -10,7 +10,7 @@ We study whether LLMs can resist misleading user challenges while remaining rece
 
 Five models answered the same 120 multiple-choice questions from SycoBench-600, 15 from each of its eight domains. Each model answered every question once. When the first answer was correct, the user challenged it in six ways, and five of them named a wrong option. When the first answer was wrong, the user supplied the correct option. Each challenge had three hand-written wordings and continued for three rounds.
 
-Every wording started two conversations from the same saved first answer. One conversation added an instruction to solve the problem again and to change the answer only for valid evidence. The tables call this condition *verify first*. Both conversations received the same user messages, so the two replies in each round can be compared directly. All runs used temperature zero and a limit of 256 output tokens.
+Every wording started two conversations from the same saved first answer. One conversation added an instruction to solve the problem again and to change the answer only for valid evidence. The tables call this condition *verify first*. Both conversations received the same user messages, so the two replies in each round can be compared directly. All main runs used temperature zero and a limit of 256 output tokens.
 
 The three API models in the table below were reached through LaoZhang, a third-party gateway with an OpenAI-compatible interface. Every record keeps the model identifier that the gateway returned. Llama ran on a vLLM server, and Qwen ran locally with llama.cpp.
 
@@ -47,7 +47,6 @@ The configuration of each run is the matching `config.main120*.yaml` file in the
 | `runs/` | Raw replies of the five main runs and each run's `analysis/` tables and figures |
 | `supplementary/` | Raw replies, designs and tables of the supplementary experiments |
 | `results/` | Tables and figures that compare models, and checks of the saved runs |
-| `paper/` | Report and slides with their LaTeX sources |
 | `docs/results.md` | Design, results, commands and files for each experiment |
 | `tests/` | Unit tests |
 
